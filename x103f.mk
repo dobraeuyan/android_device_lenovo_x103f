@@ -11,7 +11,8 @@ DEVICE_PACKAGE_OVERLAYS := device/lenovo/x103f/overlay $(DEVICE_PACKAGE_OVERLAYS
 
 PRODUCT_PACKAGES += \
     X103OverlayFrameworksRes \
-    X103OverlaySystemUI
+    X103OverlaySystemUI \
+    BatteryHealth
 
 PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-impl \
