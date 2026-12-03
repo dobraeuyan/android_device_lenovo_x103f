@@ -9,5 +9,7 @@ android_app {
     },
     overrides: [
         "TeleService",
+        "MmsService",
+        "messaging",
     ],
 }

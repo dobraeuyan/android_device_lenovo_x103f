@@ -21,6 +21,11 @@ PRODUCT_PACKAGES += \
     keystore.msm8909
 
 PRODUCT_COPY_FILES += \
+    device/lenovo/x103f/audio/mixer_paths_msm8909_pm8916.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths_msm8909_pm8916.xml \
+    device/lenovo/x103f/keylayout/goodix-ts.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/goodix-ts.kl \
+    device/lenovo/x103f/keylayout/msm8909-pm8916-snd-card_Button_Jack.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/msm8909-pm8916-snd-card_Button_Jack.kl \
+    device/lenovo/x103f/keylayout/qpnp_pon.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/qpnp_pon.kl \
+    device/lenovo/x103f/keylayout/soc_gpio_keys.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/soc_gpio_keys.kl \
     device/lenovo/x103f/rootdir/etc/fstab.qcom:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.qcom \
     device/lenovo/x103f/rootdir/etc/init.device.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.device.rc
 
