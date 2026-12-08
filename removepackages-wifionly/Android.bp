@@ -8,6 +8,7 @@ android_app {
         enabled: false,
     },
     overrides: [
+        "AudioFX",
         "TeleService",
         "MmsService",
         "messaging",

@@ -5,8 +5,6 @@ $(call inherit-product-if-exists, vendor/lenovo/x103f/x103f-vendor.mk)
 TARGET_SCREEN_HEIGHT := 800
 TARGET_SCREEN_WIDTH := 1280
 
-$(call inherit-product-if-exists, frameworks/native/build/tablet-7in-hdpi-1024-dalvik-heap.mk)
-
 DEVICE_PACKAGE_OVERLAYS := device/lenovo/x103f/overlay $(DEVICE_PACKAGE_OVERLAYS)
 
 PRODUCT_PACKAGES += \
@@ -17,7 +15,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-impl \
     android.hardware.keymaster@3.0-impl \
-    android.hardware.keymaster@3.0-service \
     keystore.msm8909
 
 PRODUCT_COPY_FILES += \

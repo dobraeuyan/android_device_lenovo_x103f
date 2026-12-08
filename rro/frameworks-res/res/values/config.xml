@@ -33,6 +33,8 @@
 
     <bool name="config_bluetooth_le_peripheral_mode_supported">true</bool>
 
+    <bool name="config_wifi_background_scan_support">true</bool>
+
     <string-array translatable="false" name="config_tether_usb_regexs">
         <item>"usb\\d"</item>
         <item>"rndis\\d"</item>
